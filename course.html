@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+
+  <!-- Page Information
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <meta charset="utf-8">
+  <title>Claude 實戰單日課程 · Teddy H. Tsai</title>
+  <meta name="description" content="一天學會用 Claude 重寫你的工作流程。線上報名、線上付款，完成後自動開立電子發票。">
+  <meta name="author" content="Teddy H. Tsai">
+
+  <!-- Mobile Specific Metas
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- FONT
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,800&display=swap" rel="stylesheet">
+
+  <!-- CSS
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/skeleton-light.css">
+  <link rel="stylesheet" href="css/brands.css">
+  <link rel="stylesheet" href="css/course.css">
+
+  <!-- Favicon
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+</head>
+<body class="course">
+
+  <div class="container">
+    <div class="row">
+      <div class="column">
+
+        <!-- Header
+        –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+        <header class="course-header">
+          <span class="eyebrow">單日課程 · 線上直播</span>
+          <h1>Claude 實戰單日課程</h1>
+          <p class="lede">一天學會用 Claude 重寫你的工作流程 —— 從提問、文件處理，到把重複的工作交給它。</p>
+        </header>
+
+        <!-- Course facts (edit these to match each cohort)
+        –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+        <section class="course-section">
+          <h2>課程資訊</h2>
+          <ul class="course-facts">
+            <li><span class="label">日期</span><span>每月開課，報名後以 Email 通知確切梯次</span></li>
+            <li><span class="label">時間</span><span>單日 6 小時（09:30 – 16:30，含午休）</span></li>
+            <li><span class="label">形式</span><span>線上直播 + 課後錄影回看 14 天</span></li>
+            <li><span class="label">名額</span><span>每梯次 20 人，額滿為止</span></li>
+            <li><span class="label">對象</span><span>想把 AI 用在日常工作上的專業工作者，不需程式基礎</span></li>
+            <li><span class="label">講師</span><span>Teddy H. Tsai</span></li>
+          </ul>
+        </section>
+
+        <!-- Outline
+        –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+        <section class="course-section">
+          <h2>你會學到什麼</h2>
+          <ol class="course-outline">
+            <li>Claude 能做與不能做的事：用對場景，比用對提示詞更重要。</li>
+            <li>把一份雜亂的資料，變成可以直接使用的摘要、表格與簡報草稿。</li>
+            <li>長文件工作流：合約、報告、研究資料的閱讀、比對與重點抽取。</li>
+            <li>用 Projects 與自訂指示，把個人與團隊的規則固定下來。</li>
+            <li>驗證與把關：如何檢查 AI 的輸出，讓它成為可交付的工作成果。</li>
+            <li>課後演練：把你手上真實的一項工作，當場改成 AI 流程。</li>
+          </ol>
+        </section>
+
+        <!-- Price
+        –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+        <section class="course-section">
+          <h2>費用</h2>
+          <div class="price-card">
+            <div class="amount">NT$ <span data-course-price>3,600</span> <small>／人</small></div>
+            <p>含稅價，完成付款後開立電子發票（可指定手機條碼載具、捐贈或公司統編）。</p>
+            <p>兩人以上同時報名，請在「報名人數」直接選擇人數，一併結帳與開立發票。</p>
+          </div>
+        </section>
+
+        <!-- Enrolment form
+        –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+        <section class="course-section" id="enroll">
+          <h2>報名</h2>
+
+          <form id="enroll-form" novalidate>
+            <div class="field">
+              <label for="buyer-name">姓名<span aria-hidden="true"> *</span></label>
+              <input type="text" id="buyer-name" name="name" autocomplete="name" required>
+              <p class="field-error" data-error-for="buyer.name" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="buyer-email">Email<span aria-hidden="true"> *</span></label>
+              <input type="email" id="buyer-email" name="email" autocomplete="email" required>
+              <span class="hint">上課連結、繳費確認與電子發票都會寄到這個信箱。</span>
+              <p class="field-error" data-error-for="buyer.email" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="buyer-phone">手機</label>
+              <input type="tel" id="buyer-phone" name="phone" autocomplete="tel" inputmode="tel">
+              <p class="field-error" data-error-for="buyer.phone" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="quantity">報名人數</label>
+              <select id="quantity" name="quantity">
+                <option value="1" selected>1 人</option>
+                <option value="2">2 人</option>
+                <option value="3">3 人</option>
+                <option value="4">4 人</option>
+                <option value="5">5 人</option>
+              </select>
+              <span class="hint">合計 <strong data-total-amount>NT$ 3,600</strong>（含稅）。</span>
+              <p class="field-error" data-error-for="quantity" hidden></p>
+            </div>
+
+            <fieldset>
+              <legend class="fieldset-legend">電子發票</legend>
+              <div class="radio-grid">
+                <label><input type="radio" name="invoice_type" value="member" checked> 會員載具（推薦）</label>
+                <label><input type="radio" name="invoice_type" value="mobile"> 手機條碼</label>
+                <label><input type="radio" name="invoice_type" value="cert"> 自然人憑證</label>
+                <label><input type="radio" name="invoice_type" value="donate"> 捐贈發票</label>
+                <label><input type="radio" name="invoice_type" value="company"> 公司統編</label>
+              </div>
+              <p class="field-error" data-error-for="invoice.type" hidden></p>
+
+              <div class="field" data-invoice-field="mobile" hidden>
+                <label for="carrier-mobile">手機條碼</label>
+                <input type="text" id="carrier-mobile" name="carrier_mobile" placeholder="/ABC+123" maxlength="8" autocapitalize="characters">
+                <span class="hint">/ 開頭共 8 碼，可使用 0-9、A-Z、+、-、.</span>
+                <p class="field-error" data-error-for="invoice.carrier_id" hidden></p>
+              </div>
+
+              <div class="field" data-invoice-field="cert" hidden>
+                <label for="carrier-cert">自然人憑證條碼</label>
+                <input type="text" id="carrier-cert" name="carrier_cert" placeholder="AB12345678901234" maxlength="16" autocapitalize="characters">
+                <span class="hint">2 碼英文加 14 碼數字。</span>
+                <p class="field-error" data-error-for="invoice.carrier_id" hidden></p>
+              </div>
+
+              <div class="field" data-invoice-field="donate" hidden>
+                <label for="npoban">捐贈碼</label>
+                <input type="text" id="npoban" name="npoban" placeholder="25885" maxlength="7" inputmode="numeric">
+                <span class="hint">3～7 碼數字，發票將捐贈給該愛心碼所屬機構。</span>
+                <p class="field-error" data-error-for="invoice.npoban" hidden></p>
+              </div>
+
+              <div class="field" data-invoice-field="company" hidden>
+                <label for="tax-id">統一編號</label>
+                <input type="text" id="tax-id" name="tax_id" placeholder="12345675" maxlength="8" inputmode="numeric">
+                <p class="field-error" data-error-for="invoice.tax_id" hidden></p>
+              </div>
+
+              <div class="field" data-invoice-field="company" hidden>
+                <label for="invoice-title">發票抬頭</label>
+                <input type="text" id="invoice-title" name="invoice_title" placeholder="○○股份有限公司">
+                <span class="hint">開立三聯式發票，將於課後以 Email 寄送。</span>
+                <p class="field-error" data-error-for="invoice.title" hidden></p>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="note">備註（選填）</label>
+              <textarea id="note" name="note" rows="3" placeholder="想在課堂上解決的問題、發票寄送需求…"></textarea>
+            </div>
+
+            <p class="notice error" id="form-error" role="alert" hidden></p>
+
+            <button type="submit" class="button button-submit" id="submit-button">送出報名</button>
+            <p class="hint" style="margin-top: 8px;">送出後會顯示付款方式；款項確認後開立電子發票並寄送上課連結。</p>
+          </form>
+
+          <!-- Result panel, filled in by js/course.js -->
+          <div class="notice success receipt" id="enroll-result" role="status" hidden></div>
+        </section>
+
+        <!-- Order lookup
+        –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+        <section class="course-section" id="lookup">
+          <h2>查詢報名狀態</h2>
+          <form id="lookup-form" novalidate>
+            <div class="field">
+              <label for="lookup-order">訂單編號</label>
+              <input type="text" id="lookup-order" name="order_id" placeholder="CL20260826-7KQ2M">
+            </div>
+            <div class="field">
+              <label for="lookup-token">查詢碼</label>
+              <input type="text" id="lookup-token" name="token" placeholder="報名成功時顯示的查詢碼">
+            </div>
+            <button type="submit" class="button button-submit">查詢</button>
+          </form>
+          <div class="notice receipt" id="lookup-result" role="status" hidden></div>
+        </section>
+
+        <footer class="course-footer">
+          <p>電子發票由 <a href="https://invoice.amego.tw/api_doc/" rel="noopener">Amego 光貿電子發票加值中心</a> 開立並上傳財政部平台，中獎時由加值中心通知。</p>
+          <p><a href="index.html">← 回到 Teddy H. Tsai 的連結頁</a></p>
+        </footer>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/course-config.js"></script>
+  <script src="js/course.js"></script>
+</body>
+</html>

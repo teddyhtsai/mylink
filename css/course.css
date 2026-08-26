@@ -1,0 +1,281 @@
+/* Course page
+––––––––––––––––––––––––––––––––––––––––––––––––––
+   Layered on top of skeleton-light.css + brands.css so the course page
+   keeps the same type and colours as the LittleLink landing page. */
+
+:root {
+  --course-accent: #D97757;
+  --course-ink: #222;
+  --course-muted: #6B6B6B;
+  --course-line: #E4E4E4;
+  --course-surface: #FAF9F7;
+  --course-ok: #1B7F4B;
+  --course-error: #C0392B;
+}
+
+body.course {
+  background: #fff;
+  color: var(--course-ink);
+}
+
+.course .container {
+  max-width: 720px;
+  /* skeleton centres the LittleLink column; long-form copy and form fields
+     read better flush left. The hero keeps its own centring below. */
+  text-align: left;
+}
+
+.course-header {
+  text-align: center;
+}
+
+.course-header {
+  margin: 48px 0 8px;
+}
+
+.course-header .eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--course-surface);
+  border: 1px solid var(--course-line);
+  color: var(--course-muted);
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.course-header h1 {
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.course-header .lede {
+  font-size: 20px;
+  color: var(--course-muted);
+}
+
+.course-section {
+  margin: 40px 0;
+}
+
+.course-section h2 {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.course-facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--course-line);
+}
+
+.course-facts li {
+  display: flex;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--course-line);
+  margin: 0;
+}
+
+.course-facts .label {
+  flex: 0 0 96px;
+  color: var(--course-muted);
+}
+
+.course-outline {
+  padding-left: 20px;
+}
+
+.course-outline li {
+  margin-bottom: 10px;
+}
+
+.price-card {
+  background: var(--course-surface);
+  border: 1px solid var(--course-line);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.price-card .amount {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.price-card .amount small {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--course-muted);
+}
+
+.price-card p {
+  margin: 8px 0 0;
+  color: var(--course-muted);
+  font-size: 16px;
+}
+
+/* Form
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+
+.field {
+  margin-bottom: 20px;
+}
+
+.field label,
+.fieldset-legend {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.field .hint {
+  display: block;
+  margin-top: 4px;
+  color: var(--course-muted);
+  font-size: 14px;
+}
+
+.course input[type="text"],
+.course input[type="email"],
+.course input[type="tel"],
+.course input[type="number"],
+.course textarea,
+.course select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font-size: 16px;
+  font-family: inherit;
+  color: var(--course-ink);
+  background: #fff;
+  border: 1px solid #CCC;
+  border-radius: 8px;
+}
+
+.course input:focus,
+.course textarea:focus,
+.course select:focus {
+  border-color: var(--course-accent);
+  outline: 2px solid rgba(217, 119, 87, 0.2);
+}
+
+.course fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+.radio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+}
+
+.radio-grid label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--course-line);
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  margin: 0;
+}
+
+.radio-grid label:has(input:checked) {
+  border-color: var(--course-accent);
+  background: var(--course-surface);
+}
+
+.radio-grid input {
+  margin: 0;
+}
+
+.radio-grid + .field-error,
+[data-invoice-field] {
+  margin-top: 16px;
+}
+
+.course .button-submit {
+  width: 100%;
+  max-width: 360px;
+  color: #fff;
+  background-color: var(--course-accent);
+  border: 0;
+}
+
+.course .button-submit:hover,
+.course .button-submit:focus {
+  filter: brightness(92%);
+  color: #fff;
+}
+
+.course .button-submit[disabled] {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.field-error {
+  margin-top: 4px;
+  color: var(--course-error);
+  font-size: 14px;
+}
+
+.notice {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--course-line);
+  background: var(--course-surface);
+  font-size: 16px;
+}
+
+.notice.error {
+  border-color: var(--course-error);
+  color: var(--course-error);
+  background: #FDF3F2;
+}
+
+.notice.success {
+  border-color: var(--course-ok);
+  background: #F1F9F4;
+}
+
+.receipt dl {
+  margin: 0;
+}
+
+.receipt dt {
+  color: var(--course-muted);
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.receipt dd {
+  margin: 2px 0 0;
+  font-size: 18px;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.course-footer {
+  margin: 56px 0 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--course-line);
+  color: var(--course-muted);
+  font-size: 14px;
+}
+
+.course-footer a {
+  color: var(--course-muted);
+}
+
+[hidden] {
+  display: none !important;
+}

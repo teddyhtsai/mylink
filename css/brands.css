@@ -157,6 +157,14 @@ button:hover,
 .button.button-line:focus {
   filter: brightness(90%) }
 
+/* Course */
+.button.button-course {
+  color: #FFFFFF;
+  background-color: #D97757 }
+.button.button-course:hover,
+.button.button-course:focus {
+  filter: brightness(90%) }
+
 /* WhatsApp */
 .button.button-whatsapp {
   color: #FFFFFF;

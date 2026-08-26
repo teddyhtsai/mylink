@@ -16,3 +16,21 @@ Using [Skeleton](http://getskeleton.com/) let us build something that loads quic
 ![Publish](https://cdn.cottle.cloud/littlelink/fork-edit-publish.png)
 
 You won't need gulp, npm, or anything else to make LittleLink work, it uses the bare essentials. You can just fork LittleLink, edit `index.html`, and publish. Use [ZEIT Now](https://zeit.co/github) for continuous deployment when you make an update to your LittleLink.
+
+---
+
+## 🎓 課程收費頁 · Course checkout
+
+`course.html` 是掛在這個連結頁上的一頁式課程報名／收費頁，`server/` 提供它的結帳 API，
+並串接 [Amego 光貿電子發票](https://invoice.amego.tw/api_doc/) 開立電子發票
+（手機條碼、自然人憑證、捐贈碼、公司統編皆支援）。
+
+```bash
+cp .env.example .env    # 填入 AMEGO_INVOICE / AMEGO_APP_KEY / ADMIN_TOKEN
+npm run dev             # 不呼叫 Amego 的試跑模式，http://localhost:8787/course.html
+npm test
+```
+
+設定、API 一覽與欄位對應請見 [docs/amego-invoice.md](docs/amego-invoice.md)。
+靜態頁面仍可繼續放在 GitHub Pages，只需把 `js/course-config.js` 的 `apiBase`
+指向後端網址即可。

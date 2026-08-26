@@ -1,0 +1,12 @@
+{
+  "claude-oneday": {
+    "id": "claude-oneday",
+    "name": "Claude 實戰單日課程",
+    "subtitle": "一天學會用 Claude 重寫你的工作流程",
+    "price": 3600,
+    "currency": "TWD",
+    "tax_included": true,
+    "invoice_description": "Claude 實戰單日課程報名費",
+    "max_quantity": 10
+  }
+}

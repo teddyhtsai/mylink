@@ -1,0 +1,16 @@
+{
+  "name": "mylink-course",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-page course checkout for MyLink, with Amego (光貿) e-invoice issuing",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "AMEGO_ENABLED=0 ADMIN_TOKEN=dev-token node server/index.js",
+    "test": "node --test \"server/test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "MIT"
+}

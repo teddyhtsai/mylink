@@ -1,1 +1,9 @@
 theme: jekyll-theme-cayman
+exclude:
+  - server/
+  - docs/
+  - data/
+  - node_modules/
+  - package.json
+  - package-lock.json
+  - .env.example
